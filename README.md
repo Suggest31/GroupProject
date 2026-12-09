@@ -161,8 +161,7 @@ composer test
 
 | Участник | Роль | GitHub |
 |----------|------|--------|
-| Имя Фамилия | Разработчик | [@username](https://github.com/username) |
-| Имя Фамилия | Разработчик | [@username](https://github.com/username) |
+| Артём Сазонов | Разработчик | [@Suggest31](https://github.com/Suggest31) |
 
 ## Лицензия
 
